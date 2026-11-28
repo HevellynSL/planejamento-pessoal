@@ -183,7 +183,8 @@ export default function TelaVisaoGeral() {
         </Cartao>
 
         <Cartao style={estilos.cartaoFimMes}>
-          <View>
+          {/* flex: 1 = o texto da esquerda quebra linha, o valor fica inteiro */}
+          <View style={{ flex: 1 }}>
             <Text style={estilos.legendaForte}>Caixa no fim do mês</Text>
             <Text style={estilos.legenda}>Previsão com tudo o que entra e sai no mês</Text>
           </View>
@@ -192,6 +193,7 @@ export default function TelaVisaoGeral() {
               estilos.valorFimMes,
               mesAtual.saldoFinal < 0 && { color: CORES.negativo },
             ]}
+            numberOfLines={1}
           >
             {formatarMoeda(mesAtual.saldoFinal, moeda)}
           </Text>
@@ -526,6 +528,7 @@ const estilos = StyleSheet.create({
     gap: 12,
   },
   valorFimMes: {
+    flexShrink: 0, // o valor nunca é espremido nem quebra em duas linhas
     fontSize: 18,
     fontWeight: '800',
     color: CORES.primaria,
