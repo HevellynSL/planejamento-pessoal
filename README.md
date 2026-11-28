@@ -9,15 +9,6 @@ Feito com **React Native + Expo + TypeScript**. O mesmo código roda no **iPhone
 
 > 🇬🇧 **English summary:** Personal finance app built with React Native, Expo and TypeScript. It separates recurring bills from one-off/instalment expenses, tracks monthly spending by category and projects the cash balance for the next 12 months (month-to-month rollover). Runs on iOS, Android and as an installable PWA. Fully offline: data stays on the device, with JSON backup/restore.
 
-<!--
-Capturas de tela: crie a pasta docs/prints, coloque os prints com estes nomes
-e apague esta linha de comentário (e a de baixo) para elas aparecerem.
-
-| Visão Geral | Lançamentos | Linha do Tempo |
-|---|---|---|
-| ![Visão Geral](docs/prints/visao-geral.png) | ![Lançamentos](docs/prints/lancamentos.png) | ![Linha do Tempo](docs/prints/linha-do-tempo.png) |
--->
-
 ---
 
 ## Funcionalidades
@@ -55,41 +46,4 @@ src/
 │   ├── gastos.tsx       # Gastos do mês por categoria
 │   ├── lancamentos.tsx  # Recorrentes, extras e receitas
 │   └── linha-do-tempo.tsx
-├── components/          # Peças visuais reutilizáveis
-├── projection.ts        # Motor de cálculo (projeção, parcelas, histórico)
-├── DadosContext.tsx     # Estado global e ações
-├── storage.ts           # Persistência, validação e migração
-├── backup.ts            # Backup no celular
-├── backup.web.ts        # Backup na web
-└── types.ts             # Modelo de dados
-public/                  # Arquivos do PWA (manifest, ícones, index.html)
-scripts/publicar-web.js  # Gera e publica a versão web
-```
-
-As telas não calculam nada: elas leem do `DadosContext`, que usa o `projection.ts` (funções puras) para calcular a projeção.
-
-## Como rodar
-
-Pré-requisitos: Node.js LTS e o app **Expo Go** no celular.
-
-```bash
-npm install
-npx expo start        # escaneie o QR code com o Expo Go
-npx expo start --web  # versão web no navegador
-```
-
-Publicar a versão web (Vercel):
-
-```bash
-node scripts/publicar-web.js
-```
-
-## Próximos passos
-
-- [ ] Publicação na Google Play (EAS Build)
-- [ ] Publicação na App Store
-- [ ] Notificações de vencimento e modo escuro
-
----
-
-Desenvolvido por **Hevellyn** · [GitHub](https://github.com/HevellynSL)
+├─
