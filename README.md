@@ -9,6 +9,15 @@ Feito com **React Native + Expo + TypeScript**. O mesmo código roda no **iPhone
 
 > 🇬🇧 **English summary:** Personal finance app built with React Native, Expo and TypeScript. It separates recurring bills from one-off/instalment expenses, tracks monthly spending by category and projects the cash balance for the next 12 months (month-to-month rollover). Runs on iOS, Android and as an installable PWA. Fully offline: data stays on the device, with JSON backup/restore.
 
+## Telas
+
+| Visão Geral | Próximos 12 meses | Gastos do mês |
+|---|---|---|
+| <img src="docs/prints/visao-geral.png" width="250"> | <img src="docs/prints/grafico.png" width="250"> | <img src="docs/prints/gastos.png" width="250"> |
+
+| Lançamentos | Linha do Tempo |
+|---|---|
+| <img src="docs/prints/lancamentos.png" width="250"> | <img src="docs/prints/linha-do-tempo.png" width="250"> |
 ---
 
 ## Funcionalidades
